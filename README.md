@@ -4,6 +4,8 @@ A classic side-scrolling 2D platformer made in **Unity 6 (C#)**. Run, jump, stom
 
 **[Play it in your browser on Hugging Face](https://huggingface.co/spaces/Saadullah11011/marty-platformer)**
 
+**[Download the Android app (APK)](https://github.com/Sullah11011/marty-platformer/raw/main/android/MartyPlatformer.apk)**: on-screen touch controls, works offline, Android 7 and newer.
+
 ![Marty Platformer screenshot](docs/screenshot.png)
 
 ## Controls
@@ -25,6 +27,12 @@ A classic side-scrolling 2D platformer made in **Unity 6 (C#)**. Run, jump, stom
 - Flag pole goal, game over and auto-restart
 - Forward-scrolling camera across a 150-tile level
 - Procedural pixel art and chiptune sound effects (no external assets)
+
+## Android app
+
+[`android/MartyPlatformer.apk`](android/MartyPlatformer.apk) is a signed Android build of this game with on-screen touch controls. It runs the same HTML5 port as the browser version, full screen and offline.
+
+To install it, download the APK on your phone and tap it. The first time, Android asks you to allow installs from that app (for example Chrome or Files).
 
 ## Project layout
 
