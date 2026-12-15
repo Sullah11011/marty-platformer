@@ -30,8 +30,8 @@ A classic side-scrolling 2D platformer made in **Unity 6 (C#)**. Run, jump, stom
 
 | Path | Contents |
 |---|---|
-| `Assets/Scripts` | Gameplay: `PlayerController`, `Enemy`, `QuestionBlock`, `Brick`, `PowerUpMushroom`, `Coin`, `GoalFlag`, `CameraFollow`, `GameManager`, `GameInput`, `SoundFx` |
-| `Assets/Editor/GameBuilder.cs` | Generates the sprites, prefabs, level and scene (menu **Mario Game > Build Everything**) |
+| `Assets/*.cs` | Gameplay: `PlayerController`, `Enemy`, `QuestionBlock`, `Brick`, `PowerUpMushroom`, `Coin`, `GoalFlag`, `CameraFollow`, `GameManager`, `GameInput`, `SoundFx` |
+| `Assets/Editor/GameBuilder.cs` | Generates the sprites, prefabs, level and scene (menu **Mario Game > Build Everything**). Lives in `Editor/` so player builds compile |
 | `Assets/Editor/WebGLBuildTool.cs` | One-click browser build |
 | `Assets/Scenes/Level1.unity` | The generated level |
 
@@ -53,9 +53,13 @@ Unity.exe -batchmode -quit -projectPath . -executeMethod WebGLBuildTool.Build -l
 
 Output goes to `Builds/WebGL` (uncompressed, ready for any static host).
 
+## Web version
+
+`web/index.html` is a faithful HTML5 port of this game (same level, rules and controls), so it runs instantly in any browser and powers the [Hugging Face Space](https://huggingface.co/spaces/Saadullah11011/marty-platformer). Open the file locally to play offline.
+
 ## Author
 
 Made by **Saad Ullah**: AI engineer, trainer and game developer.
 [GitHub](https://github.com/Sullah11011) · [Hugging Face](https://huggingface.co/Saadullah11011) · [LinkedIn](https://www.linkedin.com/in/saadullah-/)
 
-All art and sound are original. Licensed under the MIT License.
+All art and sound are original (the web version uses a teal-and-orange Marty and a blue power-up). Licensed under the MIT License.
